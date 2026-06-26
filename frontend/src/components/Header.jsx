@@ -6,8 +6,8 @@ export function Header() {
     <header className={styles.header}>
       <div className={styles.inner}>
         <Link to="/" className={styles.logo}>
-          <span className={styles.logoMark}>DHB</span>
-          <span className={styles.logoText}>dev hiring board</span>
+          <span className={styles.logoMark}>T</span>
+          <span className={styles.logoText}>Tarang</span>
         </Link>
         <nav className={styles.nav}>
           <Link to="/health" className={styles.navLink}>
@@ -19,7 +19,7 @@ export function Header() {
             rel="noreferrer"
             className={styles.navLink}
           >
-            github ↗
+            {/* github ↗ */}
           </a>
         </nav>
       </div>

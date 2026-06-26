@@ -1,4 +1,4 @@
-# Dev Hiring Board
+# Tarang — Dev Hiring Board
 
 A distributed job aggregation engine that scrapes dev roles from multiple sources, normalizes them into a PostgreSQL schema, and serves a searchable UI.
 

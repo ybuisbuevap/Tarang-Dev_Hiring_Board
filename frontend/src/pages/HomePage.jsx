@@ -33,7 +33,7 @@ export function HomePage() {
               <span className={styles.heroAccent}>aggregated.</span>
             </h1>
             <p className={styles.heroSub}>
-              Scraped from Remotive, We Work Remotely, and Wellfound.
+              Tarang aggregates dev jobs from Remotive, We Work Remotely, and more.
               Updated every few hours. No noise.
             </p>
           </div>
