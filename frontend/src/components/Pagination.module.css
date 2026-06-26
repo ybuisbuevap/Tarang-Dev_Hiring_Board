@@ -1,0 +1,63 @@
+.pagination {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 0 4px;
+}
+
+.count {
+  font-size: 0.78rem;
+  color: var(--muted);
+  font-weight: 500;
+}
+
+.pages {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+}
+
+.pageGroup {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+}
+
+.btn {
+  min-width: 32px;
+  height: 32px;
+  padding: 0 8px;
+  border-radius: var(--radius);
+  border: 1px solid transparent;
+  color: var(--ink-2);
+  font-size: 0.8rem;
+  font-weight: 500;
+  transition: all 0.12s;
+}
+
+.btn:hover:not(:disabled) {
+  background: var(--white);
+  border-color: var(--hairline);
+  color: var(--ink);
+}
+
+.btn:disabled { opacity: 0.3; cursor: not-allowed; }
+
+.btnActive {
+  background: var(--teal);
+  border-color: var(--teal);
+  color: #fff;
+  font-weight: 600;
+}
+
+.btnActive:hover {
+  background: var(--teal-2) !important;
+  border-color: var(--teal-2) !important;
+  color: #fff !important;
+}
+
+.ellipsis {
+  color: var(--muted);
+  font-size: 0.8rem;
+  padding: 0 4px;
+}

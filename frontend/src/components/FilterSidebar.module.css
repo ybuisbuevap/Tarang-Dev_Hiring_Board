@@ -1,0 +1,144 @@
+.sidebar {
+  width: 200px;
+  flex-shrink: 0;
+}
+
+.sidebarHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--hairline);
+  margin-bottom: 4px;
+}
+
+.sidebarTitle {
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--teal);
+}
+
+.resetBtn {
+  font-size: 0.72rem;
+  color: var(--blue);
+  font-weight: 600;
+  transition: opacity 0.15s;
+}
+
+.resetBtn:hover { opacity: 0.7; }
+
+.group {
+  padding: 14px 0;
+  border-bottom: 1px solid var(--hairline);
+}
+
+.group:last-child { border-bottom: none; }
+
+.groupLabel {
+  display: block;
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 8px;
+}
+
+.groupItems {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.tagGrid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+/* Source / filter chips */
+.chip {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  padding: 5px 9px;
+  border-radius: var(--radius);
+  border: 1px solid var(--hairline);
+  background: var(--white);
+  color: var(--ink-2);
+  font-size: 0.8rem;
+  text-align: left;
+  transition: all 0.12s;
+  width: 100%;
+  font-weight: 400;
+}
+
+.chip:hover {
+  background: var(--cream-2);
+  border-color: var(--hairline-2);
+  color: var(--ink);
+}
+
+/* Yellow active for source/type/recency filters */
+.chipActive {
+  background: var(--yellow-pale);
+  border-color: var(--yellow-dark);
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.chipActive:hover {
+  background: var(--yellow-pale);
+  border-color: var(--yellow-dark);
+}
+
+.chipDot {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: var(--hairline-2);
+  flex-shrink: 0;
+}
+
+.chipActiveDot {
+  background: var(--yellow-dark);
+}
+
+.chipCount {
+  font-size: 0.68rem;
+  color: var(--muted);
+}
+
+.chipActive .chipCount {
+  color: var(--yellow-dark);
+}
+
+/* Tech tag chips — blue active */
+.tagChip {
+  font-size: 0.7rem;
+  padding: 3px 8px;
+  border-radius: 4px;
+  border: 1px solid var(--hairline);
+  background: var(--white);
+  color: var(--ink-2);
+  cursor: pointer;
+  font-weight: 400;
+  transition: all 0.12s;
+  font-family: var(--font-mono);
+}
+
+.tagChip:hover {
+  border-color: var(--blue);
+  color: var(--blue);
+  background: var(--blue-pale);
+}
+
+.tagChipActive {
+  background: var(--blue-pale);
+  border-color: rgba(0,119,200,0.35);
+  color: var(--blue-dim);
+  font-weight: 600;
+}

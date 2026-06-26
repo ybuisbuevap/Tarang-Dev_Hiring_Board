@@ -1,0 +1,119 @@
+.page {
+  min-height: calc(100vh - 52px);
+  background: var(--cream);
+  padding: 28px 24px;
+}
+
+.inner {
+  max-width: 860px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.pageHeader {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 16px;
+  padding-bottom: 20px;
+  border-bottom: 2px solid var(--teal);
+}
+
+.back {
+  display: block;
+  font-size: 0.78rem;
+  color: var(--muted);
+  margin-bottom: 6px;
+  font-weight: 500;
+  transition: color 0.12s;
+}
+
+.back:hover { color: var(--teal); }
+
+.title {
+  font-size: 1.35rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+}
+
+.overallStatus {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.82rem;
+  font-weight: 700;
+  padding: 7px 14px;
+  border-radius: 20px;
+  border: 1px solid var(--hairline);
+  background: var(--white);
+}
+
+.statusDot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.section {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.sectionTitle {
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--teal);
+}
+
+.logList {
+  background: var(--white);
+  border: 1px solid var(--hairline);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+}
+
+.logRow {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 18px;
+  border-bottom: 1px solid var(--hairline);
+  transition: background 0.1s;
+}
+
+.logRow:last-child { border-bottom: none; }
+.logRow:hover { background: var(--cream); }
+
+.logDot { width: 7px; height: 7px; border-radius: 50%; flex-shrink: 0; }
+
+.logSource { font-size: 0.8rem; font-weight: 700; color: var(--ink); width: 130px; flex-shrink: 0; }
+
+.logStatus {
+  font-size: 0.72rem;
+  font-weight: 600;
+  width: 190px;
+  flex-shrink: 0;
+  font-family: var(--font-mono);
+}
+
+.logMeta { font-size: 0.75rem; color: var(--muted); flex: 1; }
+.logTime { font-size: 0.7rem; color: var(--muted); white-space: nowrap; font-weight: 500; }
+.logError { font-size: 0.7rem; color: var(--red); cursor: help; font-weight: 700; }
+
+.empty { color: var(--muted); font-size: 0.85rem; padding: 16px 0; }
+.loading { color: var(--muted); font-size: 0.88rem; padding: 48px 0; text-align: center; }
+.errorMsg { color: var(--red); font-size: 0.85rem; padding: 48px 0; text-align: center; }
+
+@media (max-width: 768px) {
+  .page { padding: 16px; }
+  .pageHeader { flex-direction: column; align-items: flex-start; }
+  .logRow { flex-wrap: wrap; gap: 6px; }
+  .logSource, .logStatus { width: auto; }
+}
