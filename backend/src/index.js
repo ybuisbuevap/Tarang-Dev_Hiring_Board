@@ -1,6 +1,7 @@
 import 'dotenv/config';
 import express from 'express';
 import { pool } from './db/pool.js';
+import { migrate } from './db/migrate.js';
 import { startWorker, registerRepeatableJobs } from './workers/scrapeWorker.js';
 import jobsRouter from './routes/jobs.js';
 import adminRouter from './routes/admin.js';
@@ -41,6 +42,9 @@ async function start() {
     console.error('[db] connection failed:', err.message);
     process.exit(1);
   }
+
+  // Run migrations on startup
+  await migrate();
 
   // Start BullMQ worker
   startWorker();

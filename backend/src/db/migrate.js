@@ -6,7 +6,7 @@ import { pool } from './pool.js';
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const migrationsDir = join(__dirname, '../../migrations');
 
-async function migrate() {
+export async function migrate() {
   const client = await pool.connect();
 
   try {
@@ -52,11 +52,15 @@ async function migrate() {
   } catch (err) {
     await client.query('ROLLBACK');
     console.error('[migrate] failed:', err.message);
-    process.exit(1);
+    throw err;
   } finally {
     client.release();
-    await pool.end();
   }
 }
 
-migrate();
+// Allow running directly: node src/db/migrate.js
+if (process.argv[1].includes('migrate')) {
+  migrate()
+    .then(() => process.exit(0))
+    .catch(() => process.exit(1));
+}
